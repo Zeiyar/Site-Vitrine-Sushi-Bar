@@ -1,36 +1,92 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🍣 Umizoi no Sushi Bā
 
-## Getting Started
+> **Un restaurant japonais tropical – entre tradition et lagon.**  
+> Développé en moins de 4 heures avec **Next.js**, **Tailwind CSS** et **MongoDB**.
 
-First, run the development server:
+---
 
-```bash
+## 🏝️ À propos du projet
+
+**Umizoi no Sushi Bā** est un concept fictif de restaurant japonais inspiré des îles tropicales.  
+L’idée : allier la fraîcheur du poisson local pêché le matin 🌊 à l’esthétique zen japonaise 🍱.
+
+Ce projet a été conçu comme une **démonstration de rapidité et de cohérence front-end / back-end**,  
+intégrant design, API, base de données et responsive design complet.
+
+---
+
+## ⚙️ Stack technique
+
+| Outil / Technologie | Rôle |
+|---------------------|------|
+| **Next.js 14** | Framework React full-stack |
+| **React** | Interface utilisateur réactive |
+| **Tailwind CSS** | Design rapide et responsive |
+| **TypeScript** | Sécurité des types et maintenabilité |
+| **MongoDB + Mongoose** | Base de données des menus |
+| **Vercel** | Hébergement et déploiement |
+| **Lucide Icons** | Icônes vectorielles légères |
+| **Noto Sans JP** | Typographie japonaise élégante |
+
+---
+
+## 🍱 Fonctionnalités principales
+
+- **Page d’accueil immersive** avec image de fond et ambiance zen  
+- **Menu dynamique** (Classiques, Tropicaux, Box) alimenté depuis une **base MongoDB**  
+- **Descriptions détaillées** avec ingrédients, poissons et composition  
+- **Affichage responsive mobile / tablette / desktop**  
+- **Page de connexion stylisée**, avec gradient et effet de verre fumé  
+- **Thème japonais tropical personnalisé** :  
+  - Couleurs principales : bleu lagon `#025d69` & saumon doré `#fba986`  
+  - Accents chauds : ambre / rouge japonais  
+- **Navigation fluide** avec ancres et effet `scroll-smooth`  
+- **Effets visuels** : overlay dégradé, hover animé, ombres douces  
+
+---
+
+## 🐟 Structure du projet
+
+my-next-app/
+├── app/
+│ ├── api/
+│ │ └── menu/route.ts → API Next.js (GET menu MongoDB)
+│ ├── menu/page.tsx → Page du menu dynamique
+│ ├── login/page.tsx → Page de connexion
+│ ├── utils/arrow.tsx → Bouton “retour en haut”
+│ ├── layout.tsx → Layout global (header + footer)
+│ └── page.tsx → Page d’accueil (Hero section)
+│
+├── db.js → Connexion MongoDB
+├── scripts/seed.js → Script d’initialisation du menu
+├── public/image/ → Images du site
+├── public/icons/ → Icônes décoratives SVG
+└── README.md
+
+
+---
+
+## 🚀 Installation & lancement
+
+### 1️⃣ Cloner le projet
+---bash
+git clone https://github.com/Zeiyar/Site-Vitrine-Sushi-Bar.git
+cd umizoi-sushi-bar
+
+2️⃣ Installer les dépendances
+npm install
+
+3️⃣ Configurer l’environnement
+
+Créer un fichier .env.local à la racine :
+
+MONGODB_URI=mongodb+srv://<user>:<password>@cluster.mongodb.net/umizoi
+
+4️⃣ (Optionnel) Initialiser la base de données
+node scripts/seed.js
+
+5️⃣ Lancer le serveur local
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+➡️ Puis ouvrir http://localhost:3000
