@@ -93,7 +93,6 @@ function MenuCard({ item }: { item: any }) {
       className="relative rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-500 bg-white cursor-pointer group"
       onClick={toggle}
     >
-      {/* 🖼 Image */}
       <img
         src={item.image}
         alt={item.name}
@@ -104,7 +103,6 @@ function MenuCard({ item }: { item: any }) {
         }`}
       />
 
-      {/* 🧾 Overlay principal */}
       <div
         className={`
           absolute inset-0 flex flex-col justify-center items-center text-center p-4
@@ -114,7 +112,6 @@ function MenuCard({ item }: { item: any }) {
           ${showText ? "opacity-100" : "opacity-100 group-hover:opacity-100"}
         `}
       >
-        {/* 🏷️ Titre centré (toujours visible) */}
         <h3
           className={`text-lg font-semibold drop-shadow-md transition-all duration-500 ${
             showText ? "translate-y-[-60px] text-amber-300" : "text-white"
@@ -123,13 +120,11 @@ function MenuCard({ item }: { item: any }) {
           {item.name}
         </h3>
 
-        {/* 🐟 Poisson visible sous le titre */}
         {item.fish && !showText && (
           <p className="text-xs text-gray-200 italic mt-1">🐟 {item.fish}</p>
         )}
       </div>
 
-      {/* 🧾 Bloc d’infos détaillé (affiché au hover/clic) */}
       <div
         className={`
           absolute bottom-0 left-0 right-0 p-4 bg-black/70 backdrop-blur-sm

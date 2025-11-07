@@ -5,7 +5,8 @@ import {NextResponse} from "next/server";
 export async function GET(request) {
     await connectDB();
 
-    const category = request.nextUrl.searchParams.get("category");
+    const { searchParams } = new URL(request.url);
+    const category = searchParams.get("category");
     const filter = category ? {category} : {};
 
     const items = await MenuItem.find(filter);
