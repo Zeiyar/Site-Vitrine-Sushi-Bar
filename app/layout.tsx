@@ -64,10 +64,10 @@ export default function RootLayout({
             </div>
 
             <div className="flex gap-6">
-              <a href="https://www.instagram.com/__boulbega__/" target="_blank" className="hover:text-amber-300 transition">
+              <a href="https://www.linkedin.com/in/corentin-mariey-7b1051382/" target="_blank" className="hover:text-amber-300 transition">
                 <img
-                  src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg"
-                  alt="Instagram"
+                  src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/linkedin.svg"
+                  alt="Linkedin"
                   className="h-6 w-6 invert hover:invert-0 transition"
                 />
              </a>
